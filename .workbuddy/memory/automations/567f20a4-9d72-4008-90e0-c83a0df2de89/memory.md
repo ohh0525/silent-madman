@@ -291,3 +291,5 @@
 - 乱码双重复检：报告 10,661 字，字符白名单仅全角标点 + 有意使用的 β/σ + 语义通读修 2 处（多余空格、「台账第 10-13 条」改指 🎯 10-13）；追加型文件（log/BACKLOG/daily/automation memory）用落盘 `a` 模式脚本追加，不批量改旧文。
 
 | 2026-12-01 | 补跑（11-28～11-30 无记录，不追补），连续第二十六期零新增，七维全绿、G 第二十六次复核通过（59/18）；无 ingest；开局 `main...origin/main` 干净 | 3 条（12-01A/B/C，母题=**把默认由结构本身回答的问题改写成由可核查的支持关系回答**：纠错最小支持 / 不可信影响可证上界 / harness 适配摊销），一手 abs 全直开核验（连续第十期满格），只登记 + 登台账 3 行 ⏸；DualPM 与 No Perfect Guardrail 备查升级 [verified] | 见推送结果（api_push.py 唯一通道，远端 tree == 本地 tree 为准） |
+
+- **推送结果（12-01）**：本地 commit `255bfa9` → 远端 `30c9a6c6`（API 重建，sha 不同 tree 同，正常）；远端 tree == 本地 tree `aeb0f7af` 已用 api.github.com `git/ref/heads/main` 无缓存端点 + `?t=` + no-cache 独立核实 ✅；脚本自动对齐后 `git status -sb` 干净无 ahead/behind。5 文件 / 148 行新增，1 次推送即成功，健康态第十一期。
