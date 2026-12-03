@@ -2006,3 +2006,26 @@ Wiki 规模未变：**13 源 / 47 内容页 / 49 个 `.md`**。
 ### 三、结转
 
 🎯 维持 **10-13「检索准入 × 跨主体状态隔离」⭐ ⏸（51 天）**（A/B/C 三条分别在规则维护单位 / 派生记忆闭包 / 多机编排载体上展开，均不提供跨主体状态隔离机制证据 ⇒ 不触碰、不结清、不降级）；次位 10-14B（50 天）；素材侧最老 ⏸ 09-17「多智能体共享记忆」（77 天）。天数用 date 口径重算。
+
+## [2026-12-03] update | Land radar 12-03A/B/C as three draft annotations (user directive: 三条候选先落地，先补到 Skill 和 MemoryGovernance)
+
+### 一、用户指令与落点
+
+用户拍板「三条候选先落地，先补到 [[Skill]] 和 [[MemoryGovernance]]」。按 wiki 既有惯例落为 **draft annotation, pending ingest** 批注——保留 banner、不写 `sources:`、不转正、不写 `learning-materials/`，仍待用户逐条人工核查后才移除 banner 并把 slug 移进 frontmatter。三条一手来源已于 2026-12-03 雷达轮次 WebFetch 直开核验并标 [verified]。
+
+| 行 | 落点页 | 批注标题 | 机制核心 |
+|---|---|---|---|
+| **12-03A** | `concepts/Skill.md`（第 57 行前，11-10A 节之后） | Playbook maintenance gets a per-rule utility function | RACE：每条规则带经验效用分数，树状 rollout 对比行为证据，UCB 留一估价 + 门控提交；斥 ACE helpful/harmful 为模型自我归因的 surface-level proxy |
+| **12-03B** | `concepts/MemoryGovernance.md`（第 140 行前，UPDATE 触发器诸节之后） | UPDATE has a derived closure | DUNE：源事实更新须连带撤派生结论，证据节点 + 依赖边 + validity/currentness 双值 + 加权 hinge-loss；DRM-bench 3,200 场景，84.8% / 73.6%，四项 +9.6/+14.8/+22.2/+22.5 |
+| **12-03C** | `concepts/MultiAgent.md`（第 155 行前，验证器前提诸节之后） | Orchestration becomes a diagnosable, regenerable script | COS：协作写成可执行脚本，从 trace 诊断失败并重生成，改动只限编排策略；BrowseComp 89.65% / FrontierScience 53.33%，+2.37 / +21.67 |
+
+### 二、机制与边界
+
+- 三页 `last_updated` 更新为 2026-12-03；`tags` 与 `sources:` **未改**（sources 仍只列已摄取 slug）。
+- 每条批注都自带 🔴 证据等级与 ⚠️ 限制段，逐条排除了虚构数字：12-03A 一手 abs 零具体数字，正文明确声明不引用任何提升幅度；12-03B/C 数字均出自已直开的 abs 摘要并标明作者自报。
+- 边界互指：A ↔ 11-10A（机制 vs 原则）/ 11-25B（算法 vs 排序）/ 扩展十（只优化能力不碰风险）；B ↔ 11-16B StateGraph（3,200 场景续作）/ 12-01A（收缩 vs 扩散镜像）/ 10-25B DELETE 闭包（改值 vs 删除）/ 第 19 条合成审计（见 `SCAN-LINES.md`）；C ↔ 12-01C HyperHarness（单机 vs 多机）/ [[AgentHarness]]（静态职责 vs 被版本化的编排）/ 11-25B（内容消融 vs 结构重生成）。
+- 批注计数按固定口径（行首严格横幅 `> **Draft annotation, pending ingest.`）**59 → 62 处 / 18 文件不变**；`tools/annotation_baseline.json` 已用 `--update-baseline` 同步并由维度 G 断言。overview.md 的 synthesis 与 `last_updated` 依 2026-10-22 裁定不动，仅在 As-of 段落追加一行计数说明。
+
+### 三、复核
+
+落地后须复跑 `health.py` + `daily_lint.py` 七维（A/B/C/E/F 应为 0，D 73/73，G 62/62），并在报告与 daily log 中把三条状态由 `⏸ 已建议未动` 改为 `✅ 已落为草稿批注（待人工核查）`。

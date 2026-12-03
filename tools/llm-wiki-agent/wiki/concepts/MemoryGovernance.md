@@ -3,7 +3,7 @@ title: "Memory Governance"
 type: concept
 tags: [agent-memory, memory-governance, memory-lifecycle, forgetting, learned-policy, intrinsic-evaluation, scoped-revision, owner-attribution, protection-descriptor, discarded-column, memory-pricing, deletion-closure, upstream-invalidation, capture-feedback-loop, action-conditioned-verification, selection-layer, control-plane]
 sources: [memory-lifecycle, agent-memory-provenance]
-last_updated: 2026-10-26
+last_updated: 2026-12-03
 ---
 
 # Memory Governance
@@ -136,6 +136,31 @@ The reason to split them is diagnostic: an **end-to-end QA score stirs four diff
 **Scan-line assignment.** Reported as an instance of **line 15 — granularity audit** ("does this number survive a change of observation scale?"): measured **per turn** the loop is invisible; measured **per session** it is about **2×** larger. Recorded in `.workbuddy/memory/concept-radar/2026-10-26.md` §三 as **not** warranting a new scan line.
 
 ⚠️ **Evidence grade, must sit beside the numbers.** **Simulated** users; leakage = **attribute-inference accuracy**, not a leakage event; **4 support models unnamed**; the repair is a **single instruction** with untested robustness; a **single protocol**; no independent replication.
+
+
+## UPDATE has a derived closure — changing a source retracts what was built on it *(ledger row 12-03B; applied 2026-12-03)*
+
+> **Draft annotation, pending ingest.** Not yet backed by a source page in this wiki — verified against live sources on 2026-12-03 (recorded in `.workbuddy/memory/concept-radar/2026-12-03.md`, candidate 2; ledger row **12-03B**). Remove this banner when the material is ingested and human-reviewed, and move the source slug into the frontmatter `sources` field.
+>
+> 🔴 **Preprint, author-reported; DRM-bench is built by the same authors, and "derived" is their labelling rule. Best measured derived-update accuracy is 73.6% — still below 75%.**
+
+**The half of UPDATE this page never had.** The four-action table grades **Update** by *coexistence vs supersession* — is the old entry replaced by the new one. The 10-26A section above adds a second **trigger**: something this memory depends on lapsed. 11-16B shows that a corrected upstream fact leaves **derived beliefs standing** and separates support from mere semantic relatedness by counterfactual intervention. 12-01A asks the mirror question — the **minimum** set of parent values that must be repaired. None of them states the general rule for **what else must be withdrawn when a source changes**. **DUNE** (`arXiv:2612.03740`; Kexin Ma / Meng Zhang / Shenglin Chen / Changwu Zhang / Shixuan Liu / Ruochun Jin; cs.AI; v1 **2026-12-02**) states it.
+
+- **Object — derived memory.** Borrowing *materialized views / incremental view maintenance*, a downstream **conclusion, answer or plan** whose value or validity silently depends on a source fact is a derived memory. Maintenance must repair **both** the source evidence **and** every derived memory that depends on it — otherwise the bank is locally correct and globally stale.
+- **Mechanism — evidence as nodes, dependency as edges.** Each node carries **validity** and **currentness** (two values); a source update propagates over the graph and every dependent node is recomputed with a **weighted hinge loss**. **DRM-bench**: **3,200** two-session scenarios spanning **semantic / episodic / procedural** memory.
+- **Measured** (author-reported): source update **84.8%**, derived update **73.6%** — best among the methods tested; average **F1 / LLM Judge / SourceUpdate / DerivedUpdate +9.6 / +14.8 / +22.2 / +22.5 points**.
+
+**Consequence for this page.** `UPDATE` acquires a **second success criterion** alongside supersession: *the derived closure was invalidated too*. This is the 10-26A trigger's missing **object** — 10-26A says *an invalidation arrives*, DUNE says *here is the set it reaches*. It sits at the **UPDATE × QA** boundary: Capture and Recall are untouched. It also gives [[Provenance]] a **third object** — beyond *where did this fact come from*, now *is the conclusion derived from it still valid*.
+
+**Boundaries (do not merge these).**
+- **vs 11-16B (StateGraph)** — that uses counterfactual intervention to tell *support* from *semantic relatedness* on StateChangeBench (50 cases) and shows cascade withdrawal is missing; this **scales it to 3,200 scenarios** and writes an explicit **derived-update criterion**. Sequel, not duplicate.
+- **vs 12-01A (minimum support)** — mirror images: that row asks *which parent values must be kept to force a conclusion* (**shrink**), this one asks *which derived conclusions must fall when this parent changes* (**expand**).
+- **vs 10-25B (`DELETE` closure, this page)** — that row is about a **deletion** and whether its closure is complete; here nothing is deleted, a value **changes**. Same dependency graph, different verb.
+- **vs scan line 19 (composition audit, see `SCAN-LINES.md`)** — that asks whether a batch of individually authorised conclusions holds together; this asks what happens to the whole batch when **one authorised source lapses**. Shared closure, opposite direction.
+
+⚠️ **Evidence grade:** preprint, **not peer-reviewed**, **author-reported**; DRM-bench **self-built** and the "derived" labels are **defined by the authors**; **84.8% / 73.6% are the best among tested methods, not absolute reliability**; cross-backbone transfer and **dependency-extraction precision are not given** in the abstract. PDF needed to check benchmark construction before this becomes a full page.
+
+Sources (all [verified], first-hand opened 2026-12-03): https://arxiv.org/abs/2612.03740v1 · https://arxiv.org/html/2612.03740v1
 
 ## Forgetting is a capability, not a failure
 - **“Failed to forget” is now a deductible score.** Memora's **FAMA** = recall score − **stale-dependency penalty** (it explicitly penalises reliance on deleted or superseded memories). This turns *“the agent is quoting a superseded runbook as current”* from rhetoric into a number.

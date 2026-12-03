@@ -3,7 +3,7 @@ title: "Multi-Agent Orchestration"
 type: concept
 tags: [multi-agent, test-time-communication, orchestration, verifier, cross-contamination, protocol-pivoting, substrate-centric, repair-gap, repair-pricing, latent-communication, autonomous-vs-user-serving, setting-transfer]
 sources: [multi-agent]
-last_updated: 2026-10-25
+last_updated: 2026-12-03
 ---
 
 # Multi-Agent Orchestration (多智能体协作)
@@ -151,6 +151,31 @@ The authors' own verdict, verbatim: **"For agents that serve people, the SAS is 
 **Remaining limits that must travel with it:** the **slope is unresolved** — −0.41, 95% CI **[−1.51, +0.68]**, **crossing zero**, with model-by-domain effects dominating; **only one architecture** was tested (centralized MAS), so nothing here generalizes to decentralized designs; and the **single cell showing a gain** was the one nearest 45% **and used a second simulator**.
 
 **Pricing.** **5.5×** is a directly citable hard number for scan line 4 (resource pricing).
+
+
+## Orchestration becomes a diagnosable, regenerable script *(ledger row 12-03C; applied 2026-12-03)*
+
+> **Draft annotation, pending ingest.** Not yet backed by a source page in this wiki — verified against live sources on 2026-12-03 (recorded in `.workbuddy/memory/concept-radar/2026-12-03.md`, candidate 3; ledger row **12-03C**). Remove this banner when the material is ingested and human-reviewed, and move the source slug into the frontmatter `sources` field.
+>
+> 🔴 **Preprint, author-reported, no variance / significance / token-cost figures; two of the four benchmarks have no numbers in the abstract; "changes limited to orchestration policy" is a design constraint, not an independently verified property.**
+
+**The question this page has left open.** The load-bearing sentence here is *the verifier is the precondition of the gain* — but the page never says **where the verifier is written, or who may change it**. Scan-line 13 turned framework choice into a safety variable; 12-01C (HyperHarness) made the harness a **generated artefact** for a single agent. **COS** (`arXiv:2612.03504`; Xuanwei Hu / Ziyin Qiu / Hanjun Wang / Rui Wang / Yiran Zhao / Jing Kong / Yanchen Deng / Bo An; cs.MA; v1 **2026-12-02**) pushes the same move from **one agent to a team**.
+
+- **The object is the orchestration script.** For each task the collaboration is written as an **executable script**: it states explicitly **which agents are called, the control flow, and how information is exchanged**, and the runtime executes it directly. Predefined workflows are readable but fixed; runtime delegation adapts but hides its control flow — the script takes the middle position: **readable *and* regenerable**.
+- **Regeneration is evidence-driven and auditable.** When accumulated evidence does not support a candidate answer, the failure is **diagnosed from the execution trace** and the script is regenerated; a **fact store** carries reviewed findings across rounds. Each regeneration is **explicit in code, traceable to the diagnosed failure, and restricted to orchestration policy** — so the revision itself is an inspectable object.
+- **Measured** (same base model, against ReAct / Frontier Agent / DeepSeek Harness on four benchmarks): **BrowseComp 89.65%** and **FrontierScience-Research 53.33%**, **+2.37 / +21.67 points** over the strongest baseline.
+
+**Consequence for this page.** "A verifier must exist" now has a **location and a revision discipline**: it lives in a script that can be read, diagnosed from a trace, and re-issued — and the re-issue is bounded. This is the multi-agent counterpart of [[AgentHarness]]'s static duty map: the harness page says **what the shell does**, this says **the shell is itself versioned engineering**.
+
+**Boundaries (do not merge these).**
+- **vs predefined workflow / runtime delegation** — fixed-but-readable vs adaptive-but-opaque; this is the third cell, *readable and regenerable*.
+- **vs 12-01C (HyperHarness)** — that generates one personalised harness **for one user**; this regenerates orchestration **for a team, from diagnosed failure evidence**. Different adaptation target.
+- **vs [[AgentHarness]] / the scan-line-13 cross-framework result** — the harness page is a **static anatomy of duties**, the cross-framework row turns *which framework* into a variable; this makes **orchestration itself the observed and revised object**.
+- **vs 11-25B (Autoresearch Harness)** — that **ablates harness content** (what instructions to keep); this regenerates **collaboration structure** (who is called, how information flows).
+
+⚠️ **Evidence grade:** preprint, **not peer-reviewed**, **author-reported**; **89.65% / 53.33% come with baseline deltas only** — no variance, significance, or cost/token accounting; the other two of four benchmarks have **no numbers in the abstract**; "changes limited to orchestration policy" is the authors' **design constraint**; the fact store's "reviewed finding" criterion is **undisclosed**. PDF needed for the full four-benchmark table and regeneration budget.
+
+Sources (all [verified], first-hand abs opened 2026-12-03): https://arxiv.org/abs/2612.03504 · https://arxiv.org/html/2612.03504v1 (official full text link, not read section-by-section) · https://doi.org/10.48550/arXiv.2612.03504
 
 ## Why It Matters
 - **It is the wiki's first "between agents" page.** All 39 prior pages and both connection diagrams describe a single agent; this page opens the space dimension the wiki had never covered.

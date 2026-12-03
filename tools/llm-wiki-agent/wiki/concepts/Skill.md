@@ -3,7 +3,7 @@ title: "Skill"
 type: concept
 tags: [anthropic, skill, progressive-disclosure, design-pattern, self-evolving-skills]
 sources: [skill]
-last_updated: 2026-11-10
+last_updated: 2026-12-03
 ---
 
 # Skill
@@ -53,6 +53,32 @@ This page defines a Skill as an **organised folder a developer writes and curate
 - **Boundaries:** vs 11-09C (forge_dc) — that compiles **user corrections** into behavioural RULEs ("never make this mistake again"); these compile **execution traces** into task capability ("do this better"). Both are experience → imperative asset, with different input signals. vs [[LongTermMemory]] — a memory entry stores a fact; a Skill stores a procedure. vs Anchor (`arXiv:2611.10382`) — memory admission vs skill admission, the same question ("what entitles this experience to be stored?") on two asset types.
 
 ⚠️ **Limits:** all three are **abstract-level** citations (HTML tables not opened); each uses its **own self-built benchmark** and the gains are not on comparable scales (+17.12 total over baseline vs +4.38 on a paired diagnostic set vs a qualitative eight-dataset claim) — **do not compare them horizontally**. None tests the safety side; the risk-transfer statement is an inference from 11-07A, not an experiment in these papers.
+
+
+## Playbook maintenance gets a per-rule utility function — the admission gate is now an algorithm *(ledger row 12-03A; applied 2026-12-03)*
+
+> **Draft annotation, pending ingest.** Not yet backed by a source page in this wiki — verified against live sources on 2026-12-03 (recorded in `.workbuddy/memory/concept-radar/2026-12-03.md`, candidate 1; ledger row **12-03A**). Remove this banner when the material is ingested and human-reviewed, and move the source slug into the frontmatter `sources` field.
+>
+> 🔴 **Preprint, not peer-reviewed. The first-hand abstract carries no numbers at all** — no improvement figure is quoted here; the HTML full text has a comparison figure but the retrieved body text did not include per-item values.
+
+**The gap this page leaves.** The 11-10A section above ends with a governance answer — *a validation gate* — and states plainly that none of the three self-evolving systems tested the safety side. 11-25B adds the maintenance ranking ("delete idle lessons > merge > promote to rule"). Both remain **assertions about what a gate should do**, not a mechanism for deciding which individual rule earns its place. **RACE** (`arXiv:2612.03366`; Zihao Chen / Xiangyue Zhao / Peilin Zhao — Shanghai Jiao Tong University + Peking Union Medical College; cs.AI; v1 **2026-12-02**) supplies that mechanism.
+
+- **Reframe the playbook as a population.** Each rule is an individual carrying an empirically estimated utility score. Tree rollouts expose **contrastive behavioural evidence on a shared decision prefix**, so a rule's effect can be attributed without re-running the whole task from scratch.
+- **Price each rule without a held-out task set.** A **UCB-guided leave-one-out valuation** estimates a rule's actual contribution; a **gating protocol commits only edits that deterministically improve rollout performance**. This is the 11-10A "validation gate" turned into an executable admission rule.
+- **The explicit target of the critique:** GEPA's *prompt-as-document* rewrites the whole playbook and **erodes domain knowledge**; ACE's *playbook-as-log* only appends and **lengthens context until relevant rules are diluted**. ACE's helpful/harmful counters are called out as **a surface-level proxy of model self-attribution** — replaced here by behaviour-derived evidence.
+- **Evaluation surface:** a self-built GDVBench (ClinGen gene–disease validity curation SOP), biomedical search QA, and retrosynthesis planning.
+
+**What this does to this page.** A Skill is described above as an *organised folder* loaded on demand; the 11-10A section makes it self-writing. RACE specifies **how the write is adjudicated**: not "a human curated it" and not "the model said it was helpful", but *removing this rule changes rollout behaviour in a measurable direction*. ⇒ the admission gate has a **per-unit price** and a **commit condition**, which is exactly the missing mechanism behind 11-10A and the ranking in 11-25B.
+
+**Boundaries (do not merge these).**
+- **vs 11-10A (this page)** — that row asks *whether a gate exists* and reports that three systems have one but none measure safety; this row supplies **one concrete gate implementation** and **still does not measure the safety side**. Capability evidence, not risk evidence.
+- **vs 11-25B (Autoresearch Harness)** — that ablation finds *delete idle > merge > promote to rule* inside a fixed harness; this turns those three verbs into an **algorithm with per-rule utility estimates and gated commits**. Mechanism behind the ranking.
+- **vs [[ContextEngineering]] / [[ProgressiveDisclosure]]** — those govern **what goes into the window at each step**; this governs **how the playbook that is repeatedly loaded maintains itself**. Meta-level maintenance, not placement.
+- **vs the 11-07A capability–risk co-origin finding** — that result still transfers (a procedural asset carries both); RACE optimises **task performance only** and does not touch the risk face.
+
+🔴 **Limits beside the claim:** **three-author preprint**, only two baselines (GEPA / ACE), three domains with no comparable scale, **no variance or significance**, sampling budget and gating threshold **undisclosed**, abstract gives **zero numbers** (HTML Figure 1 exists but per-item values were not in the retrieved text). Opening the PDF for the experiment tables is a precondition of writing this up as a full concept page.
+
+Sources (all [verified], first-hand opened 2026-12-03): https://arxiv.org/abs/2612.03366 · https://arxiv.org/html/2612.03366v1 · https://github.com/ChenZihao0121/RACE
 
 ## See Also
 - [[Agent]] — Skill is the unit that empowers Agents
