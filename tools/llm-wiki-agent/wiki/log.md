@@ -2066,3 +2066,11 @@ Wiki 规模未变：**13 源 / 47 内容页 / 49 个 `.md`**。
 2. 概念雷达 3 条（12-08A DoG 答案依据图置信度校准 / 12-08B CORE-MAS 可恢复协作记忆 / 12-08C 提示注入的控制边界违规）——均只登记台账，未落任何 wiki 页。DoG 为 12-06 备查 [unverified] → [verified] 升级提名。
 3. 谱系：母题 =「可靠性判据建在哪个对象上」——A 置信度从扁平序列锚到 grounding DAG、B 记忆价值从复制/任务相关锚到失效后证据路径存活、C 注入防御从 prompt 措辞锚到控制边界与架构控制；共同反对「可靠性是模型/prompt 层面的事，加句提醒或换评分口径就能解决」。判别式轴 +3（置信度判据的结构载体 / 记忆价值的判据单位 / 注入防御的作用层），时位补 3 格（判读时 / 放置与检索时 / 输入与架构时）。
 4. 遗留：三条一手 abs 全部 WebFetch 直开核验（连续第十五期满格），且每条另开 HTML 全文页核关键数字/负面结果/局限；DoG 备查升级、`2612.07503` / `2612.04847` 全目录零撞车；Freehand（12-02B）/ Self-Context（12-02）/ RACE（12-03）为既有条目本期不重复；EMMA 无情感记忆轴不入候选。12-08B 为第 21 条边际价值审计新增诚实样本（对单拷贝 +5.2/+2.8 配对 CI 跨零）、12-08C 为第 20 条授权口径补统计侧证据并作 overview「transient 注入专页」首份支撑，均提请拍板未擅改 SCAN-LINES.md。未写 learning-materials/、未动 raw/、未用 git push。
+
+
+## [2026-12-10] maintenance | Daily lint + concept radar (no ingest)
+
+1. 七维 lint 全绿（A 悬空 0 / B 孤立 0 / C frontmatter 0 / D sources 73/73 / E index 0/0 / F 未摄取 0 / G 批注 62 处 18 文件 = 基线，第三十二次跨日复核），health 三项全过（49 页）；13 源 / 49 页 / 51 md 持平，连续第三十二期零新增、无 ingest、无修复。开局 `[ahead 6]`（前几期对齐降级累积遗留）按既定结论不干预。12-09 无执行记录，不追补。
+2. 概念雷达 3 条（12-10A 残差流指令/数据边界 NXDirection / 12-10B 记忆变换形态路由 MemRx / 12-10C 多智能体弃权归因 WHOA）——均只登记台账，未落任何 wiki 页。
+3. 谱系：母题 =「判据该建在哪个此前没被当作信号的对象上」——A 防御判据从 prompt 措辞/架构控制锚到残差流的指令-数据方向（只用 token provenance 定位）、B 路由判据从 query 文本锚到检索形状（memory-state 七特征）、C 弃权判据从自报原因/计数锚到主体身份（谁弃权）；共同反对「内容层面的显式自报信号足以判断」，是 12-08「可靠性判据建在哪个对象上」的直接续作。判别式轴 +3（防御判据的承载层 / 路由判据的信号源 / 弃权判据的载体），时位补 3 格（推理干预时 / 检索路由时 / 弃权归因时）。
+4. 遗留：三条一手 abs 全部 WebFetch 直开核验，且每条另开 HTML 全文页核机制细节/负面结果/局限（连续第十六期满格），三 ID 全目录零撞车；NoteTaker / SRGuard / PrismGuard / The Refusal Loop / Risk-Aware Decision-Making 仅二手 [unverified] 备查，The Refusal Loop（与第 20 条强相关）下期优先升级；RACE / Self-Context / DoG 既有条目不重复。12-10A 可作 overview「transient 注入专页」防御侧模型内形态、给第 20 条补授权口径防御侧，12-10B 给第 21 条补边际价值诚实样本（structuring 仅 1.9%、多跳 marginal），12-10C 命中第 9 条主体切分审计，均提请拍板未擅改 SCAN-LINES.md。未写 learning-materials/、未动 raw/、未用 git push。
