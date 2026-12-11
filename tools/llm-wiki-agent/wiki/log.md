@@ -2074,3 +2074,10 @@ Wiki 规模未变：**13 源 / 47 内容页 / 49 个 `.md`**。
 2. 概念雷达 3 条（12-10A 残差流指令/数据边界 NXDirection / 12-10B 记忆变换形态路由 MemRx / 12-10C 多智能体弃权归因 WHOA）——均只登记台账，未落任何 wiki 页。
 3. 谱系：母题 =「判据该建在哪个此前没被当作信号的对象上」——A 防御判据从 prompt 措辞/架构控制锚到残差流的指令-数据方向（只用 token provenance 定位）、B 路由判据从 query 文本锚到检索形状（memory-state 七特征）、C 弃权判据从自报原因/计数锚到主体身份（谁弃权）；共同反对「内容层面的显式自报信号足以判断」，是 12-08「可靠性判据建在哪个对象上」的直接续作。判别式轴 +3（防御判据的承载层 / 路由判据的信号源 / 弃权判据的载体），时位补 3 格（推理干预时 / 检索路由时 / 弃权归因时）。
 4. 遗留：三条一手 abs 全部 WebFetch 直开核验，且每条另开 HTML 全文页核机制细节/负面结果/局限（连续第十六期满格），三 ID 全目录零撞车；NoteTaker / SRGuard / PrismGuard / The Refusal Loop / Risk-Aware Decision-Making 仅二手 [unverified] 备查，The Refusal Loop（与第 20 条强相关）下期优先升级；RACE / Self-Context / DoG 既有条目不重复。12-10A 可作 overview「transient 注入专页」防御侧模型内形态、给第 20 条补授权口径防御侧，12-10B 给第 21 条补边际价值诚实样本（structuring 仅 1.9%、多跳 marginal），12-10C 命中第 9 条主体切分审计，均提请拍板未擅改 SCAN-LINES.md。未写 learning-materials/、未动 raw/、未用 git push。
+## [2026-12-11] maintenance | Daily lint + concept radar (no ingest)
+
+1. 七维 lint 全绿（A 悬空 0 / B 孤立 0 / C frontmatter 0 / D sources 73/73 / E index 0/0 / F 未摄取 0 / G 批注 62 处 18 文件 = 基线，第三十三次跨日复核），health 三项全过（49 页）；13 源 / 49 页 / 51 md 持平，连续第三十三期零新增、无 ingest、无修复。开局 `[ahead 9]`（前几期 API 重建 commit 的 phantom 分叉累积遗留）按既定结论不干预。
+2. 概念雷达 3 条（12-11A 持有状态不等于状态正确 Vendor Onboarding / 12-11B 落地在 dispatch 的授权 Layered Role Authorization / 12-11C 压缩的隐藏成本是 KV 重算 CARTA）——均只登记台账，未落任何 wiki 页。
+3. 谱系：母题 =「一个机制的名字与它真正起作用的位置错开了」——A 保存状态的真正承重步是在使用点对照源核验、B 角色授权真正落地在 dispatch 前的外部 gate 而非 prompt 角色元数据、C 压缩真正决定成本的是 prefix cache 复用与 re-prefill 而非 token 数；共同反对「做了机制名字里那一步就等于管住了它要管的量」。判别式轴 +3（保存 vs 核验 / 声明 vs 执行 / token 数 vs cache 复用），时位补 3 格（状态被使用时 / 动作被 dispatch 时 / prefix lookup 时）。
+4. 遗留：三条一手 abs 全部 WebFetch 直开核验且每条另开 HTML 全文页核关键数字/负面结果/局限（连续第十七期满格），三 ID 全目录零撞车；上期结转的 The Refusal Loop（2612.01151）与 Ambient Authority（2612.07857）一手 abs 直开升级 [verified-abs]，受 1 至 3 条约束不扩写为正式候选；SRGuard 维持 [unverified]。12-11A 正面回应 overview「记忆治理无生产证据」并给第 7 条可见性审计补「重建 ≠ 核对」反向，12-11B 给第 20 条授权口径补配置级消融证据，12-11C 命中第 4 条资源定价盘点与 overview「持久化执行」，均提请拍板未擅改 SCAN-LINES.md。未写 learning-materials/、未动 raw/、未用 git push。
+
