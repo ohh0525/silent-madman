@@ -2081,3 +2081,11 @@ Wiki 规模未变：**13 源 / 47 内容页 / 49 个 `.md`**。
 3. 谱系：母题 =「一个机制的名字与它真正起作用的位置错开了」——A 保存状态的真正承重步是在使用点对照源核验、B 角色授权真正落地在 dispatch 前的外部 gate 而非 prompt 角色元数据、C 压缩真正决定成本的是 prefix cache 复用与 re-prefill 而非 token 数；共同反对「做了机制名字里那一步就等于管住了它要管的量」。判别式轴 +3（保存 vs 核验 / 声明 vs 执行 / token 数 vs cache 复用），时位补 3 格（状态被使用时 / 动作被 dispatch 时 / prefix lookup 时）。
 4. 遗留：三条一手 abs 全部 WebFetch 直开核验且每条另开 HTML 全文页核关键数字/负面结果/局限（连续第十七期满格），三 ID 全目录零撞车；上期结转的 The Refusal Loop（2612.01151）与 Ambient Authority（2612.07857）一手 abs 直开升级 [verified-abs]，受 1 至 3 条约束不扩写为正式候选；SRGuard 维持 [unverified]。12-11A 正面回应 overview「记忆治理无生产证据」并给第 7 条可见性审计补「重建 ≠ 核对」反向，12-11B 给第 20 条授权口径补配置级消融证据，12-11C 命中第 4 条资源定价盘点与 overview「持久化执行」，均提请拍板未擅改 SCAN-LINES.md。未写 learning-materials/、未动 raw/、未用 git push。
 
+
+
+## [2026-12-16] maintenance | Daily lint + concept radar (no ingest)
+
+1. 七维 lint 全绿（A 悬空 0 / B 孤立 0 / C frontmatter 0 / D sources 73/73 / E index 0/0 / F 未摄取 0 / G 批注 62 处 18 文件 = 基线，第三十四次跨日复核），health 三项全过（49 页）；13 源 / 49 页 / 51 md 持平，连续第三十四期零新增、无 ingest、无修复。开局 `git status -sb` 干净（0 ahead / 0 behind，健康态延续），无并发未提交改动。12-12 至 12-15 无执行记录，不追补。log.md 追加后复跑 lint 仍全绿。
+2. 概念雷达 3 条（12-16A CertMem 偏序证据下的确定答案 / 12-16B WorkMem 工作区记忆的证据-解释分离 / 12-16C Ouroboros 资产生命周期管理）——均只登记台账，未落任何 wiki 页。
+3. 谱系：母题 =「记忆/资产维护的默认动作被重新指派责任人与判据」——A 冲突消解从单赢家改由确定性引擎只答在所有优先修复中都为真的值（否则弃答）、B 跨会话继承把不可变证据与可修订解释分成两层、C 资产池从只增不减改成写/修订/退役三角色 + 理论演进边界；共同反对「写入即采纳、保留即有效、LLM 自由裁量即维护」。判别式轴 +3（冲突消解的判据载体 / 记忆分层的可修订面 / 资产维护的责任角色），时位补 3 格（查询裁决时 / 证据修订时 / 资产退役时）。A 接 [[Provenance]]/[[Abstention]]/[[MemoryGovernance]]，B 接 [[LongTermMemory]]/[[MemoryGovernance]]/11-16B StateGraph/12-03B DUNE，C 接 [[Skill]]/[[MemoryGovernance]]/11-10A Skill 自演化/12-03A RACE。
+4. 遗留：三条一手 abs 全部 WebFetch 直开核验且每条另开 HTML 全文页核机制/数字/局限（连续第十八期满格），三 ID（2612.24625 / 2612.20547 / 2612.08291）全目录零撞车；12-16A 为第 21 条边际价值审计补「冲突判据换成确定性引擎」实例、12-16C 补「收益递减有理论 evolution boundary」首个实例，均提请拍板；overview 六项开放项本期无正面结清（CertMem 仅部分触记忆治理可靠性、未答生产证据），synthesis 依 2026-10-22「仅在 ingest 时修订」裁定不动。未写 learning-materials/、未动 raw/、未用 git push、未改 wiki 正文。
